@@ -1,126 +1,266 @@
-<h1 align="center">Hi, I'm Ram Pandey 👋</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Full-Stack Developer &nbsp;•&nbsp; Python &amp; Machine Learning &nbsp;•&nbsp; Java &amp; React</strong>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=185&section=header&text=Ram%20Pandey&fontSize=50&fontColor=f0f6fc&fontAlignY=38&desc=Full-Stack%20Developer%20%C2%B7%20Python%20%26%20ML%20%C2%B7%20Java%20%26%20React&descSize=17&descAlignY=62" alt="Ram Pandey" width="100%" />
+
+<a href="https://github.com/rampandey8076">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=19&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+full-stack+apps+with+React+%26+Node.js;Exploring+Python%2C+Machine+Learning+%26+RAG+systems;Deploying+on+Streamlit%2C+Netlify%2C+Render+%26+Docker;Always+learning+new+things+%26+listening+to+music" alt="Typing tagline" />
+</a>
+
+<p>
+  <a href="https://www.linkedin.com/in/ram-pandey-429b64281/"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
+  <a href="mailto:rampandey92500@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" alt="Email" /></a>
+  <a href="https://leetcode.com/u/pGkQWSBNSY/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=ffa116" alt="LeetCode" /></a>
+  <a href="https://github.com/rampandey8076"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" alt="GitHub" /></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ram-pandey-429b64281/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:rampandey92500@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://leetcode.com/u/pGkQWSBNSY/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-  <a href="https://github.com/rampandey8076">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<p>
+  <a href="#about">About</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech Stack</a> &nbsp;·&nbsp;
+  <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
+  <a href="#currently-exploring">Exploring</a> &nbsp;·&nbsp;
+  <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#lets-connect">Connect</a>
 </p>
 
----
-
-### About Me
-
-- 🤖 Building **Python & Machine Learning** applications, including a **RAG Knowledge Assistant** deployed on **Streamlit**.
-- 💻 Crafting responsive frontends with **React** and scalable backends with **Node.js, Express, SQL, MongoDB, Redis, and BullMQ**.
-- 🚀 Deploying projects across **Streamlit**, **Netlify**, **Render**, and **Docker** in **Linux** environments.
-- 🧩 Solving Data Structures & Algorithms problems with **Java** and **Python** on [LeetCode](https://leetcode.com/u/pGkQWSBNSY/).
-- 🎧 Outside of coding, I enjoy **listening to music** and **continuously learning new things**.
+</div>
 
 ---
 
-### Tech Stack
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Python` · `Java` · `JavaScript` · `SQL` · `HTML5` · `CSS3` |
-| **Frontend** | `React` · `Vite` · `Streamlit` |
-| **Backend & Databases** | `Node.js` · `Express.js` · `Prisma` · `PostgreSQL` · `MongoDB` · `SQLite` · `Redis` · `BullMQ` |
-| **AI / Machine Learning** | `Machine Learning` · `Vector Databases` · `RAG` · `Embeddings` |
-| **DevOps, Cloud & OS** | `Docker` · `Linux` · `Render` · `Netlify` · `Git` · `GitHub` |
-
----
-
-### Currently Exploring
+## About
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <ul>
-        <li><strong>AI &amp; RAG Systems</strong> — embeddings, vector search, and production Streamlit apps</li>
-        <li><strong>Containers &amp; Cloud</strong> — Dockerizing services and deploying on Render &amp; Netlify</li>
-        <li><strong>Backend Architecture</strong> — caching with Redis, BullMQ queues, and SQL data modeling</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <ul>
-        <li><strong>Linux &amp; CLI Tooling</strong> — terminal workflows, shell scripting, and encrypted CLI apps</li>
-        <li><strong>Core CS &amp; DSA</strong> — problem-solving in Java &amp; Python, system design, and algorithms</li>
-      </ul>
-    </td>
-  </tr>
+<tr>
+<td width="58%" valign="top">
+
+**Full-Stack & AI/ML Developer** passionate about building practical applications, backend systems, and learning how things work under the hood.
+
+- **AI & ML** — Building **Python** & **Machine Learning** projects, including a **RAG Knowledge Assistant** deployed on **Streamlit**
+- **Full-Stack** — Crafting UIs with **React** and scalable backends with **Node.js**, **Express**, **SQL**, **MongoDB**, and **Redis**
+- **Cloud & Linux** — Containerizing with **Docker**, deploying on **Render** & **Netlify**, and working in **Linux**
+- **DSA & Hobbies** — Practicing DSA in **Java** & **Python** on [LeetCode](https://leetcode.com/u/pGkQWSBNSY/), **listening to music**, and **learning new things**
+
+</td>
+<td width="42%" valign="top">
+
+```python
+class RamPandey:
+    role = "Full-Stack & AI/ML Developer"
+    languages = ["Python", "Java", "JavaScript", "SQL"]
+    stack = ["React", "Node.js", "Docker", "Linux"]
+    deploy = ["Streamlit", "Render", "Netlify"]
+    hobbies = ["Listening to Music", "Learning New Things"]
+```
+
+</td>
+</tr>
 </table>
 
 ---
 
-### Featured Projects
+## Tech Stack
 
-| Project | Description | Stack |
+| Category | Stack |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,java,js,html,css&theme=dark" alt="Languages" /> &nbsp; `SQL` |
+| **Frontend & AI** | <img src="https://skillicons.dev/icons?i=react,vite&theme=dark" alt="Frontend" /> &nbsp; `Streamlit` `Machine Learning` `RAG` |
+| **Backend & Data** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,sqlite,redis&theme=dark" alt="Backend" /> &nbsp; `BullMQ` |
+| **DevOps & Cloud** | <img src="https://skillicons.dev/icons?i=docker,linux,netlify,githubactions,git,github&theme=dark" alt="DevOps" /> &nbsp; `Render` |
+
+---
+
+## Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [TermChat](https://github.com/rampandey8076/cli-manager)
+
+<p>
+  <img src="https://img.shields.io/github/last-commit/rampandey8076/cli-manager?style=flat-square&label=Updated&labelColor=0d1117&color=1f6feb" alt="Last commit" />
+  <img src="https://img.shields.io/github/stars/rampandey8076/cli-manager?style=flat-square&label=Stars&labelColor=0d1117&color=f0883e" alt="Stars" />
+</p>
+
+End-to-end encrypted team chat &amp; workspace collaboration CLI built for the terminal.
+
+- Encrypted group and private messaging
+- Database persistence with SQLite &amp; invite system
+- Containerized with Docker &amp; CI via GitHub Actions
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=py,sqlite,docker,githubactions&theme=dark" alt="Python, SQLite, Docker, GitHub Actions" />
+
+`Python` `Cryptography` `SQLite` `Docker`
+
+</td>
+<td width="50%" valign="top">
+
+### [RAG Knowledge Assistant](https://github.com/rampandey8076/ai-bootcamp)
+
+<p>
+  <img src="https://img.shields.io/github/last-commit/rampandey8076/ai-bootcamp?style=flat-square&label=Updated&labelColor=0d1117&color=1f6feb" alt="Last commit" />
+  <img src="https://img.shields.io/github/stars/rampandey8076/ai-bootcamp?style=flat-square&label=Stars&labelColor=0d1117&color=f0883e" alt="Stars" />
+</p>
+
+Retrieval-Augmented Generation (RAG) chatbot deployed on **Streamlit** for intelligent Q&amp;A.
+
+- Text embeddings &amp; semantic vector search
+- Context-aware responses from a custom knowledge base
+- Automated test suite for retrieval quality
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=py&theme=dark" alt="Python" />
+
+`Python` `Machine Learning` `Vector DB` `Streamlit`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [H&amp;M E-Commerce Clone](https://github.com/rampandey8076/H-M-clone-)
+
+<p>
+  <img src="https://img.shields.io/github/last-commit/rampandey8076/H-M-clone-?style=flat-square&label=Updated&labelColor=0d1117&color=1f6feb" alt="Last commit" />
+  <img src="https://img.shields.io/github/stars/rampandey8076/H-M-clone-?style=flat-square&label=Stars&labelColor=0d1117&color=f0883e" alt="Stars" />
+</p>
+
+Full-stack e-commerce clone focused on a scalable RESTful backend architecture.
+
+- Express.js server &amp; modular API routing
+- MongoDB &amp; Mongoose product schemas
+- Full Product CRUD APIs &amp; JSON handling
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,js&theme=dark" alt="Node.js, Express, MongoDB, JavaScript" />
+
+`Node.js` `Express.js` `MongoDB` `Mongoose`
+
+</td>
+<td width="50%" valign="top">
+
+### [Background Job OTP Flow](https://github.com/rampandey8076/background-job-bmql)
+
+<p>
+  <img src="https://img.shields.io/github/last-commit/rampandey8076/background-job-bmql?style=flat-square&label=Updated&labelColor=0d1117&color=1f6feb" alt="Last commit" />
+  <img src="https://img.shields.io/github/stars/rampandey8076/background-job-bmql?style=flat-square&label=Stars&labelColor=0d1117&color=f0883e" alt="Stars" />
+</p>
+
+Asynchronous email verification OTP service offloading slow delivery to background queues.
+
+- Non-blocking `POST /auth/request-verification` flow
+- BullMQ worker queues with automatic retries
+- Redis-backed job state &amp; test coverage
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=nodejs,redis,js&theme=dark" alt="Node.js, Redis, JavaScript" />
+
+`Node.js` `BullMQ` `Redis` `JavaScript`
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><strong>More Projects</strong> — Dockerized Currency Converter, Study Planner, Country Peek &amp; SkyFetch</summary>
+
+<br/>
+
+| Project | Highlights | Stack |
 | :--- | :--- | :--- |
-| **[TermChat (`cli-manager`)](https://github.com/rampandey8076/cli-manager)** | End-to-end encrypted terminal-based collaboration &amp; workspace chat CLI with database persistence and notifications. | `Python` `Cryptography` `SQLite` `Docker` |
-| **[RAG Knowledge Assistant (`ai-bootcamp`)](https://github.com/rampandey8076/ai-bootcamp)** | Retrieval-Augmented Generation (RAG) chatbot deployed on **Streamlit**, using text embeddings and vector search. | `Python` `ML` `Vector DB` `Streamlit` |
-| **[H&amp;M Clone (`H-M-clone-`)](https://github.com/rampandey8076/H-M-clone-)** | Full-stack e-commerce clone featuring an Express.js backend, MongoDB/Mongoose schemas, and Product CRUD APIs. | `Node.js` `Express.js` `MongoDB` |
-| **[Background Job OTP Flow (`background-job-bmql`)](https://github.com/rampandey8076/background-job-bmql)** | Asynchronous email verification OTP service using BullMQ background queues with automatic retries. | `Node.js` `BullMQ` `Redis` |
-| **[Dockerized Currency Converter (`Docker-currency-convertor`)](https://github.com/rampandey8076/Docker-currency-convertor)** | React + Vite currency converter packaged into a portable container image with Docker. | `React` `Vite` `Docker` |
-| **[Study Planner (`study-planner`)](https://github.com/rampandey8076/study-planner)** | Collaborative full-stack study planner with separate frontend and backend services. | `React` `Node.js` `JavaScript` |
-| **[Country Peek (`country-peek`)](https://github.com/rampandey8076/country-peek)** | Interactive React + Vite web app for exploring country details. | `React` `Vite` `JavaScript` |
-| **[SkyFetch Weather Dashboard (`SkyFetch---API-Weather-Dashboard-`)](https://github.com/rampandey8076/SkyFetch---API-Weather-Dashboard-)** | Responsive weather dashboard fetching live weather data via external APIs. | `JavaScript` `HTML5` `CSS3` |
+| **[Dockerized Currency Converter](https://github.com/rampandey8076/Docker-currency-convertor)** | React + Vite currency converter containerized with Docker. | `React` `Vite` `Docker` |
+| **[Study Planner](https://github.com/rampandey8076/study-planner)** | Collaborative full-stack study planner with frontend &amp; backend modules. | `React` `Node.js` `JavaScript` |
+| **[Country Peek](https://github.com/rampandey8076/country-peek)** | Interactive React + Vite web app for exploring country details. | `React` `Vite` `JavaScript` |
+| **[SkyFetch Weather Dashboard](https://github.com/rampandey8076/SkyFetch---API-Weather-Dashboard-)** | Responsive weather dashboard fetching live weather data via APIs. | `JavaScript` `HTML5` `CSS3` |
+
+</details>
 
 ---
 
-### GitHub Activity
+## Currently Exploring
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rampandey8076&theme=github_dark" alt="Profile Details" width="100%" />
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rampandey8076&theme=github_dark" alt="GitHub Stats" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rampandey8076&theme=github_dark" alt="Top Languages by Commit" width="49%" />
-</p>
+- **Python &amp; Machine Learning** — RAG pipelines, embeddings, and Streamlit deployments
+- **Containers &amp; Cloud** — Docker, Render backend hosting, and Netlify deployments
+- **Backend Architecture** — SQL data modeling, Redis caching, and BullMQ queues
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rampandey8076&theme=github_dark" alt="Top Languages by Repo" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rampandey8076&theme=github_dark&utcOffset=5.5" alt="Commits (Asia/Calcutta)" width="49%" />
-</p>
+</td>
+<td width="50%" valign="top">
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rampandey8076&theme=github-dark-blue&hide_border=true&background=00000000&ring=388BFD&fire=F78166&currStreakLabel=58A6FF" alt="GitHub Streak" />
-</p>
+- **Linux &amp; Terminal Tools** — shell workflows, CLI apps, and system fundamentals
+- **Core CS &amp; DSA** — problem-solving in Java &amp; Python on LeetCode
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rampandey8076/rampandey8076/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rampandey8076/rampandey8076/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/rampandey8076/rampandey8076/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/pGkQWSBNSY/">
-    <img src="https://leetcard.jacoblin.cool/pGkQWSBNSY?theme=dark&font=Karma&ext=heatmap" alt="Ram's LeetCode Stats" />
-  </a>
-</p>
+</td>
+</tr>
+</table>
 
 ---
 
-### Let's Connect
+## GitHub Activity
+
+<div align="center">
+
+<img src="profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Profile Details" width="100%" />
+
+<table>
+<tr>
+<td width="50%" align="center">
+  <img src="profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" width="100%" />
+</td>
+<td width="50%" align="center">
+  <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Top Languages by Commit" width="100%" />
+</td>
+</tr>
+<tr>
+<td width="50%" align="center">
+  <img src="profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repos per Language" width="100%" />
+</td>
+<td width="50%" align="center">
+  <img src="profile-summary-card-output/github_dark/4-productive-time.svg" alt="Productive Time" width="100%" />
+</td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=rampandey8076&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=f0883e&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e&border_radius=10" alt="GitHub Streak" />
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/pGkQWSBNSY/">
+  <img src="https://leetcard.jacoblin.cool/pGkQWSBNSY?theme=dark&font=Inter&ext=heatmap" alt="Ram's LeetCode Stats" />
+</a>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rampandey8076/rampandey8076/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rampandey8076/rampandey8076/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/rampandey8076/rampandey8076/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+## Let's Connect
 
 Open to collaborating on interesting projects and learning from the developer community.
 
 - **Email** — [rampandey92500@gmail.com](mailto:rampandey92500@gmail.com)
-- **LinkedIn** — [ram-pandey-429b64281](https://www.linkedin.com/in/ram-pandey-429b64281/)
+- **LinkedIn** — [Ram Pandey](https://www.linkedin.com/in/ram-pandey-429b64281/)
 - **LeetCode** — [pGkQWSBNSY](https://leetcode.com/u/pGkQWSBNSY/)
-- **GitHub** — [rampandey8076](https://github.com/rampandey8076)
+- **GitHub** — [@rampandey8076](https://github.com/rampandey8076)
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=95&section=footer" width="100%" alt="" />
+
+</div>
