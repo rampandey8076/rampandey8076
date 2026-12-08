@@ -11,6 +11,7 @@
   <a href="mailto:rampandey92500@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff" alt="Email" /></a>
   <a href="https://leetcode.com/u/pGkQWSBNSY/"><img src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=ffa116" alt="LeetCode" /></a>
   <a href="https://github.com/rampandey8076"><img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=58a6ff" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=rampandey8076&color=1f6feb&style=for-the-badge&label=VIEWS" alt="Profile Views" />
 </p>
 
 <p>
@@ -19,6 +20,7 @@
   <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
   <a href="#currently-exploring">Exploring</a> &nbsp;·&nbsp;
   <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+  <a href="#recent-activity">Feed</a> &nbsp;·&nbsp;
   <a href="#lets-connect">Connect</a>
 </p>
 
@@ -54,6 +56,10 @@ class RamPandey:
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=github_dark" alt="Dev Quote" />
+</p>
 
 ---
 
@@ -207,6 +213,10 @@ Asynchronous email verification OTP service offloading slow delivery to backgrou
 
 <div align="center">
 
+<img src="https://github-profile-trophy.vercel.app/?username=rampandey8076&theme=gitdimmed&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+
+<br/><br/>
+
 <img src="profile-summary-card-output/github_dark/0-profile-details.svg" alt="GitHub Profile Details" width="100%" />
 
 <table>
@@ -250,14 +260,22 @@ Asynchronous email verification OTP service offloading slow delivery to backgrou
 
 ---
 
+## Recent Activity
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+---
+
 ## Let's Connect
 
-Open to collaborating on interesting projects and learning from the developer community.
+Open to collaborating on interesting projects, sharing music recommendations, and learning from the developer community.
 
 - **Email** — [rampandey92500@gmail.com](mailto:rampandey92500@gmail.com)
 - **LinkedIn** — [Ram Pandey](https://www.linkedin.com/in/ram-pandey-429b64281/)
 - **LeetCode** — [pGkQWSBNSY](https://leetcode.com/u/pGkQWSBNSY/)
 - **GitHub** — [@rampandey8076](https://github.com/rampandey8076)
+- **Guestbook** — [Leave a note or say hi 👋](https://github.com/rampandey8076/rampandey8076/issues/new?title=Guestbook%20Entry&body=Hi%20Ram!%20)
 
 <div align="center">
 
