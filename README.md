@@ -263,8 +263,8 @@ Asynchronous email verification OTP service offloading slow delivery to backgrou
 ## Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [rampandey8076/cli-manager](https://github.com/rampandey8076/cli-manager)<br>
-2. ⬆️ Pushed undefined commit(s) to [rampandey8076/rampandey8076](https://github.com/rampandey8076/rampandey8076)<br>
+1. ⬆️ Pushed undefined commit(s) to [rampandey8076/rampandey8076](https://github.com/rampandey8076/rampandey8076)<br>
+2. ⬆️ Pushed undefined commit(s) to [rampandey8076/cli-manager](https://github.com/rampandey8076/cli-manager)<br>
 3. ⬆️ Pushed undefined commit(s) to [rampandey8076/rampandey8076](https://github.com/rampandey8076/rampandey8076)<br>
 4. ⬆️ Pushed undefined commit(s) to [rampandey8076/rampandey8076](https://github.com/rampandey8076/rampandey8076)<br>
 5. ⬆️ Pushed undefined commit(s) to [rampandey8076/rampandey8076](https://github.com/rampandey8076/rampandey8076)<br>
